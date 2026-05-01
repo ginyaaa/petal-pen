@@ -1,0 +1,55 @@
+@import 'tailwindcss';
+
+@font-face {
+  font-family: 'FOT-Seurat Pro';
+  src: url('../assets/fonts/FOT-SEURAT%20PRO%20B.OTF') format('opentype');
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+:root {
+  font-family: 'FOT-Seurat Pro', 'Gill Sans', 'Trebuchet MS', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: inherit;
+}
+
+.rain-cloud-size {
+  scale: 1;
+}
+
+@media (min-width: 769px) and (max-width: 1366px) and (orientation: landscape) {
+  .rain-cloud-size {
+    scale: 0.7;
+  }
+}
+
+@keyframes error-shake {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+
+  20% {
+    transform: translateX(-5px);
+  }
+
+  40% {
+    transform: translateX(5px);
+  }
+
+  60% {
+    transform: translateX(-3px);
+  }
+
+  80% {
+    transform: translateX(3px);
+  }
+}
