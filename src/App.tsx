@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import Intro from './components/dialogue'
 import JournalGuide from './components/journal'
-import { MusicToggleButton } from './components/SoundManager'
+import { MusicToggleButton } from './components/SoundManager.tsx'
 import { preloadSectionAssets } from './utils'
 
 type AppScreen = 'intro' | 'guide'
